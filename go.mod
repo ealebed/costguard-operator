@@ -3,7 +3,7 @@ module github.com/ealebed/costguard-operator
 go 1.26.7
 
 require (
-	cloud.google.com/go/bigquery v1.86.5
+	cloud.google.com/go/bigquery v1.87.0
 	github.com/onsi/ginkgo/v2 v2.38.0
 	github.com/onsi/gomega v1.45.0
 	google.golang.org/api v0.319.0
