@@ -5,7 +5,7 @@ go 1.27.0
 require (
 	cloud.google.com/go/bigquery v1.87.0
 	github.com/onsi/ginkgo/v2 v2.39.1
-	github.com/onsi/gomega v1.47.1
+	github.com/onsi/gomega v1.47.2
 	google.golang.org/api v0.319.0
 	k8s.io/api v0.38.0
 	k8s.io/apimachinery v0.38.0
